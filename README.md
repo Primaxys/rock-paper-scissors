@@ -8,8 +8,12 @@
 
 2. Break the problem into small problems that you're comfortable solving. That way, you don't even realize that you've solved the big problem by solving those subproblems.
 
-### The Things that i need to improve on:
+3. I've learned how to use the DOM and it's fundamental concepts (i.e., How to append, select elements based on their ID).
 
-- I need to further enhance my problem solving skills in the upcoming projects of the curriculum
+### The things that i need to improve on:
 
-- I planned the whole problem instead of writing it in pseudocode. So, i didn't have the opportunity to actively learn how to pseudocode problems in this project.
+- I need to further enhance my problem solving skills in the upcoming projects of the curriculum.
+
+- I planned the whole problem instead of writing it in pseudocode. So, i didn't have the opportunity to learn how to pseudocode problems in this project.
+
+- I kinda struggled on how to refactor the code and add a relation to the UI. But thankfully, I finished the project! :D
